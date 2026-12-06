@@ -1,0 +1,17 @@
+{
+  "name": "Малые земли",
+  "short_name": "Малые земли",
+  "description": "Стратегия в реальном времени на карте 5 на 5: города, герой, армии и нейтральные полководцы.",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17202a",
+  "theme_color": "#17202a",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
